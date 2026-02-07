@@ -1,0 +1,1 @@
+SQLALCHEMY_DATABASE_URL = f"postgresql://test_user:user1234@195.133.146.178:5432/test"
